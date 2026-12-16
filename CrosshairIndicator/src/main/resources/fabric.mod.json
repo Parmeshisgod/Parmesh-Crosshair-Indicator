@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "parmesh_crosshair_indicator",
+  "version": "${version}",
+  "name": "Parmesh's Crosshair Indicator",
+  "description": "Adds four corner brackets around the crosshair whenever the player is targeting an entity.",
+  "authors": ["Parmesh"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.parmesh.crosshairindicator.CrosshairIndicatorClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
